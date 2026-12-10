@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gupdate xmlns="http://www.google.com/update2/response" protocol="2.0">
   <app appid='adbacgifemdbhdkfppmeilbgppmhaobf'>
-    <updatecheck codebase='https://github.com/igaktgithub/helium-ext-mirror/releases/download/ext-mirror-1/adbacgifemdbhdkfppmeilbgppmhaobf_1.7.2.crx' version='1.7.2' />
+    <updatecheck codebase='https://github.com/igaktgithub/helium-ext-mirror/releases/download/mirror-update-20261210-172754/adbacgifemdbhdkfppmeilbgppmhaobf_1.7.3.crx' version='1.7.3' />
   </app>
   <app appid='cbghhgpcnddeihccjmnadmkaejncjndb'>
     <updatecheck codebase='https://github.com/igaktgithub/helium-ext-mirror/releases/download/ext-mirror-1/cbghhgpcnddeihccjmnadmkaejncjndb_1.15.2.crx' version='1.15.2' />
